@@ -62,3 +62,5 @@ The project followed a systematic approach to model development:
 * The model is trained based on the **entropy** criterion, which measures the impurity or randomness of the data to guide the optimal splitting of nodes in the tree. This helps in building a tree that provides the most information gain at each split, leading to better classification of churn and non-churn customers.
 
 ---
+## Link
+**[check out on kaggle]->(https://www.kaggle.com/code/shreyanshkandu/traffic-situation)**
